@@ -13,7 +13,7 @@
 
 ## 3. Forge an Ops JWT
 - Create a JWT with the payload `{ "role": "ops" }`.
-- Sign it using **HS256** with the leaked secret `logvault_ops_2024`.
+- Sign it using **HS256** with the leaked secret `logvault_ops_2026`.
 - This token grants access to the monitoring API.
 - ![Step 3: forge jwt](step3_forge_jwt.png)
 
